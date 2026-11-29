@@ -2,15 +2,15 @@
   "symbol": "ETH",
   "plan_id": "ETH:2026-11-29",
   "day": "2026-11-29",
-  "as_of": 1795911862872,
+  "as_of": 1795941266842,
   "display_offset_minutes": 330,
-  "spot": 1639.75,
-  "mark": 1639.7,
-  "oracle": 1640.58,
-  "funding_hourly": 4.1792e-06,
-  "funding_apr": 0.036609792,
-  "open_interest": 626261.7993999998,
-  "oi_24h_pct": 5.668802191938438,
+  "spot": 1630.35,
+  "mark": 1629.9,
+  "oracle": 1630.67,
+  "funding_hourly": 1.4228e-06,
+  "funding_apr": 0.012463727999999999,
+  "open_interest": 631928.5734000001,
+  "oi_24h_pct": 4.68546060917121,
   "value_area": {
     "val": 1623.0,
     "poc": 1683.75,
@@ -21,14 +21,14 @@
     "sessions": 10
   },
   "developing_value_area": {
-    "val": 1643.5,
-    "poc": 1644.75,
-    "vah": 1646.5,
-    "session_progress": 0.0169
+    "val": 1626.0,
+    "poc": 1641.75,
+    "vah": 1649.5,
+    "session_progress": 0.3573
   },
   "vwap": {
-    "value": 1643.5577,
-    "sigma": 1.7055
+    "value": 1635.2318,
+    "sigma": 8.8581
   },
   "prior_day": {
     "high": 1672.1,
@@ -36,7 +36,7 @@
     "close": 1646.6,
     "open": 1661.8,
     "high_swept": false,
-    "low_swept": false
+    "low_swept": true
   },
   "pivots": {
     "p": 1650.7667,
@@ -48,14 +48,14 @@
     "s3": 1590.9333
   },
   "atr": {
-    "value": 9.8623,
-    "pct": 0.6014,
-    "median_30": 12.4342,
-    "ratio": 0.7932
+    "value": 8.5197,
+    "pct": 0.5226,
+    "median_30": 11.4745,
+    "ratio": 0.7425
   },
   "bias": {
-    "label": "Bearish",
-    "score": -3,
+    "label": "Balanced",
+    "score": -2,
     "max_score": 6
   },
   "regime": {
@@ -69,57 +69,57 @@
       "name": "Value rejection (long from VAL)",
       "side": "LONG",
       "entry": 1623.0,
-      "stop": 1618.0689,
+      "stop": 1618.7402,
       "t1": 1683.75,
       "t2": 1754.5,
       "arm_level": 1623.0,
       "arm_direction": 1,
-      "invalid_level": 1618.0689,
-      "touch_band": 3.4518,
-      "risk": 4.9311,
-      "rr1": 12.3197,
-      "rr2": 26.6673,
+      "invalid_level": 1618.7402,
+      "touch_band": 2.9819,
+      "risk": 4.2598,
+      "rr1": 14.2611,
+      "rr2": 30.8697,
       "stand_aside": false,
       "trigger": "5m close back inside value after tagging VAL 1,623.00; enter on the reclaim",
-      "invalidation": "5m close below 1,618.07: value rejected lower, stand down"
+      "invalidation": "5m close below 1,618.74: value rejected lower, stand down"
     },
     {
       "index": 1,
-      "name": "Range expansion (short below VAL)",
-      "side": "SHORT",
-      "entry": 1622.0138,
-      "stop": 1627.9311,
-      "t1": 1612.2667,
-      "t2": 1590.9333,
-      "arm_level": 1622.0138,
-      "arm_direction": -1,
-      "invalid_level": 1627.9311,
-      "touch_band": 3.4518,
-      "risk": 5.9174,
-      "rr1": 1.6472,
-      "rr2": 5.2524,
+      "name": "Range expansion (long above VAH)",
+      "side": "LONG",
+      "entry": 1755.352,
+      "stop": 1750.2402,
+      "t1": 1886.852,
+      "t2": 1770.6874,
+      "arm_level": 1755.352,
+      "arm_direction": 1,
+      "invalid_level": 1750.2402,
+      "touch_band": 2.9819,
+      "risk": 5.1118,
+      "rr1": 25.7248,
+      "rr2": 3.0,
       "stand_aside": false,
-      "trigger": "1H close below VAL 1,623.00 while still inside value; sell the confirmation, not the poke",
-      "invalidation": "1H close back above 1,623.00: the expansion failed, mirror the long at VAH"
+      "trigger": "1H close above VAH 1,754.50 while still inside value; buy the confirmation, not the poke",
+      "invalidation": "1H close back below 1,754.50: the expansion failed, mirror the short at VAL"
     },
     {
       "index": 2,
       "name": "VWAP / pivot confluence (short)",
       "side": "SHORT",
-      "entry": 1643.5577,
-      "stop": 1649.475,
-      "t1": 1633.6,
-      "t2": 1629.4333,
-      "arm_level": 1643.5577,
+      "entry": 1635.2318,
+      "stop": 1640.3436,
+      "t1": 1629.4333,
+      "t2": 1623.0,
+      "arm_level": 1635.2318,
       "arm_direction": -1,
-      "invalid_level": 1649.475,
-      "touch_band": 3.4518,
-      "risk": 5.9174,
-      "rr1": 1.6828,
-      "rr2": 2.3869,
-      "stand_aside": false,
-      "trigger": "session VWAP 1,643.56 or pivot resistance near 1,643.56; sell the rejection, not the touch",
-      "invalidation": "5m close above 1,649.48: the confluence level is lost"
+      "invalid_level": 1640.3436,
+      "touch_band": 2.9819,
+      "risk": 5.1118,
+      "rr1": 1.1343,
+      "rr2": 2.3929,
+      "stand_aside": true,
+      "trigger": "session VWAP 1,635.23 or pivot resistance near 1,635.23; sell the rejection, not the touch",
+      "invalidation": "5m close above 1,640.34: the confluence level is lost"
     }
   ],
   "warnings": []
