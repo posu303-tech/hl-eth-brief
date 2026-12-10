@@ -2,15 +2,15 @@
   "symbol": "ETH",
   "plan_id": "ETH:2026-12-10",
   "day": "2026-12-10",
-  "as_of": 1796885002767,
+  "as_of": 1796946978218,
   "display_offset_minutes": 330,
-  "spot": 1482.95,
-  "mark": 1482.96,
-  "oracle": 1483.74,
-  "funding_hourly": 1.4956e-06,
-  "funding_apr": 0.013101456,
-  "open_interest": 741475.3111999999,
-  "oi_24h_pct": -1.3969895776498986,
+  "spot": 1446.15,
+  "mark": 1446.1,
+  "oracle": 1446.71,
+  "funding_hourly": 1.25e-05,
+  "funding_apr": 0.10950000000000001,
+  "open_interest": 736036.9871999996,
+  "oi_24h_pct": null,
   "value_area": {
     "val": 1358.5,
     "poc": 1438.25,
@@ -21,14 +21,14 @@
     "sessions": 10
   },
   "developing_value_area": {
-    "val": 1469.0,
-    "poc": 1481.75,
-    "vah": 1486.5,
-    "session_progress": 0.2801
+    "val": 1459.5,
+    "poc": 1467.75,
+    "vah": 1485.0,
+    "session_progress": 0.9974
   },
   "vwap": {
-    "value": 1484.3579,
-    "sigma": 10.325
+    "value": 1469.8243,
+    "sigma": 12.4966
   },
   "prior_day": {
     "high": 1540.1,
@@ -48,14 +48,14 @@
     "s3": 1289.7
   },
   "atr": {
-    "value": 18.7118,
-    "pct": 1.2618,
-    "median_30": 18.9353,
-    "ratio": 0.9882
+    "value": 16.5629,
+    "pct": 1.1453,
+    "median_30": 18.2359,
+    "ratio": 0.9083
   },
   "bias": {
     "label": "Balanced",
-    "score": 1,
+    "score": -1,
     "max_score": 6
   },
   "regime": {
@@ -69,35 +69,35 @@
       "name": "Value rejection (short from VAH)",
       "side": "SHORT",
       "entry": 1617.0,
-      "stop": 1626.3559,
+      "stop": 1625.2814,
       "t1": 1438.25,
       "t2": 1358.5,
       "arm_level": 1617.0,
       "arm_direction": -1,
-      "invalid_level": 1626.3559,
-      "touch_band": 6.5491,
-      "risk": 9.3559,
-      "rr1": 19.1056,
-      "rr2": 27.6296,
+      "invalid_level": 1625.2814,
+      "touch_band": 5.797,
+      "risk": 8.2814,
+      "rr1": 21.5844,
+      "rr2": 31.2143,
       "stand_aside": false,
       "trigger": "5m close back inside value after tagging VAH 1,617.00; enter on the loss of the edge",
-      "invalidation": "5m close above 1,626.36: acceptance higher, stand down"
+      "invalidation": "5m close above 1,625.28: acceptance higher, stand down"
     },
     {
       "index": 1,
       "name": "Range expansion (long above VAH)",
       "side": "LONG",
-      "entry": 1618.8712,
-      "stop": 1607.6441,
+      "entry": 1618.6563,
+      "stop": 1608.7186,
       "t1": 1703.7,
-      "t2": 1877.3712,
-      "arm_level": 1618.8712,
+      "t2": 1877.1563,
+      "arm_level": 1618.6563,
       "arm_direction": 1,
-      "invalid_level": 1607.6441,
-      "touch_band": 6.5491,
-      "risk": 11.2271,
-      "rr1": 7.5557,
-      "rr2": 23.0247,
+      "invalid_level": 1608.7186,
+      "touch_band": 5.797,
+      "risk": 9.9377,
+      "rr1": 8.5577,
+      "rr2": 26.012,
       "stand_aside": false,
       "trigger": "1H close above VAH 1,617.00 while still inside value; buy the confirmation, not the poke",
       "invalidation": "1H close back below 1,617.00: the expansion failed, mirror the short at VAL"
@@ -107,19 +107,19 @@
       "name": "VWAP / pivot confluence (long)",
       "side": "LONG",
       "entry": 1427.7,
-      "stop": 1416.4729,
+      "stop": 1417.7623,
       "t1": 1438.25,
-      "t2": 1465.1236,
+      "t2": 1460.8258,
       "arm_level": 1427.7,
       "arm_direction": 1,
-      "invalid_level": 1416.4729,
-      "touch_band": 6.5491,
-      "risk": 11.2271,
-      "rr1": 0.9397,
+      "invalid_level": 1417.7623,
+      "touch_band": 5.797,
+      "risk": 9.9377,
+      "rr1": 1.0616,
       "rr2": 3.3333,
       "stand_aside": true,
-      "trigger": "session VWAP 1,484.36 or pivot support near 1,427.70; buy the hold, not the touch",
-      "invalidation": "5m close below 1,416.47: the confluence level is lost"
+      "trigger": "session VWAP 1,469.82 or pivot support near 1,427.70; buy the hold, not the touch",
+      "invalidation": "5m close below 1,417.76: the confluence level is lost"
     }
   ],
   "warnings": []
