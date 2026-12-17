@@ -1,27 +1,27 @@
 {
-  "plan_id": "ETH:2026-12-16",
+  "plan_id": "ETH:2026-12-17",
   "setups": {
     "0": {
       "armed_at": null,
       "detail": "",
       "event_at": null,
-      "last_bar_t": 1797413400000,
+      "last_bar_t": 1797468900000,
       "status": "WAITING"
     },
     "1": {
       "armed_at": null,
       "detail": "",
       "event_at": null,
-      "last_bar_t": 1797413400000,
+      "last_bar_t": 1797468900000,
       "status": "WAITING"
     },
     "2": {
       "armed_at": null,
       "detail": "",
       "event_at": null,
-      "last_bar_t": 1797413400000,
+      "last_bar_t": 1797468900000,
       "status": "WAITING"
     }
   },
-  "updated_at": 1797413910576
+  "updated_at": 1797469290463
 }
