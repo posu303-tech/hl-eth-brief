@@ -5,23 +5,23 @@
       "armed_at": 1797821100000,
       "detail": "5m close 1,504.60 below entry 1,505.00",
       "event_at": 1797821100000,
-      "last_bar_t": 1797821100000,
+      "last_bar_t": 1797850200000,
       "status": "FIRED"
     },
     "1": {
       "armed_at": 1797818700000,
       "detail": "5m close 1,515.10 above entry 1,505.00",
       "event_at": 1797818700000,
-      "last_bar_t": 1797818700000,
+      "last_bar_t": 1797850200000,
       "status": "FIRED"
     },
     "2": {
       "armed_at": 1797814800000,
       "detail": "5m close 1,513.90 above entry 1,510.20",
       "event_at": 1797814800000,
-      "last_bar_t": 1797814800000,
+      "last_bar_t": 1797850200000,
       "status": "FIRED"
     }
   },
-  "updated_at": 1797823417749
+  "updated_at": 1797850561275
 }
