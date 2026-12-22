@@ -1,53 +1,53 @@
-# ETH perp (Hyperliquid) - 2026-12-21 23:17 UTC+05:30 (17:47 UTC)
-spot 1,482.25 | mark 1,482.30 | oracle 1,483.00 | OI 723,304.46 ETH (-0.764% vs last run, -2.83% 24h)
-funding +0.00125%/hr (~+10.95%/yr, 100th pct of last 500h) | 24h notional $626.9m
+# ETH perp (Hyperliquid) - 2026-12-22 05:51 UTC+05:30 (00:21 UTC)
+spot 1,484.45 | mark 1,484.40 | oracle 1,485.00 | OI 712,410.54 ETH (-1.506% vs last run, -2.08% 24h)
+funding +0.00125%/hr (~+10.95%/yr, 100th pct of last 500h) | 24h notional $620.7m
 
-## 1) HTF bias - BALANCED (-2 of +-6)
+## 1) HTF bias - BEARISH (-3 of +-6)
 
 | component | read | score |
 |---|---|---|
-| EMA stack | mixed (1,516.69 / 1,486.43) | 0 |
+| EMA stack | mixed (1,507.41 / 1,485.89) | 0 |
 | 10-session value | price inside the value area | 0 |
-| Prior day close | closed at 38% of prior range | 0 |
+| Prior day close | closed at 34% of prior range | -1 |
 | 20-bar structure | 1H swings lower | -1 |
 | Funding percentile | 100th pct of trailing history (crowded longs = headwind) | -1 |
-| OI 24h | OI -2.8%, price -4.4%: no edge | 0 |
+| OI 24h | OI -2.1%, price -3.2%: no edge | 0 |
 
 ## 2) Intraday regime - rotational-balance, price INSIDE value
 
-- value area (10 UTC sessions, 70%): VAL 1,365.00 | POC 1,462.75 | VAH 1,505.00 (width 140.00 = 9.45% of spot, 240 bars)
-- developing session (74% elapsed): VAL 1,471.50 | POC 1,478.25 | VAH 1,504.00
-- session VWAP 1,494.63 (+1s 1,509.55 / -1s 1,479.70) | prior session VWAP 1,543.92
-- prior day: PDH 1,581.80 | PDL 1,515.30 | PDC 1,540.90 (PDH intact, PDL swept)
-- floor pivots: S3 1,443.70 | S2 1,479.50 | S1 1,510.20 | P 1,546.00 | R1 1,576.70 | R2 1,612.50 | R3 1,643.20
-- 1H ATR(14) 15.04 = 1.01% of spot | ATR vs 30d median x0.99
-- distance to POC +1.30 ATR | VAH -1.51 ATR | VAL +7.80 ATR | closes outside value (last 20): 45%
-- cross-venue funding: BinPerp +0.00024%/hr, BybitPerp +0.00011%/hr, HlPerp +0.00125%/hr
+- value area (10 UTC sessions, 70%): VAL 1,362.50 | POC 1,483.25 | VAH 1,510.50 (width 148.00 = 9.97% of spot, 240 bars)
+- developing session (1% elapsed): VAL 1,482.50 | POC 1,484.75 | VAH 1,485.50
+- session VWAP 1,484.23 (+1s 1,485.25 / -1s 1,483.20) | prior session VWAP 1,491.09
+- prior day: PDH 1,542.10 | PDL 1,458.50 | PDC 1,486.80 (PDH intact, PDL intact)
+- floor pivots: S3 1,365.90 | S2 1,412.20 | S1 1,449.50 | P 1,495.80 | R1 1,533.10 | R2 1,579.40 | R3 1,616.70
+- 1H ATR(14) 13.98 = 0.94% of spot | ATR vs 30d median x0.92
+- distance to POC +0.09 ATR | VAH -1.86 ATR | VAL +8.72 ATR | closes outside value (last 20): 15%
+- cross-venue funding: BinPerp +0.00008%/hr, BybitPerp +0.00050%/hr, HlPerp +0.00125%/hr
 
 ## 3) Setups (conditional - trigger first, then act)
 
 **S1 - Value rejection (short from VAH)** [SHORT]
-- trigger: 5m close back inside value after tagging VAH 1,505.00; enter on the loss of the edge
-- entry 1,505.00 | stop 1,512.52 | T1 1,462.75 | T2 1,365.00
-- R:R 5.62 at T1, 18.62 at T2 | risk 7.52
-- invalid: 5m close above 1,512.52: acceptance higher, stand down
-- verdict: valid only if the trigger prints (T1 5.62R)
+- trigger: 5m close back inside value after tagging VAH 1,510.50; enter on the loss of the edge
+- entry 1,510.50 | stop 1,517.49 | T1 1,483.25 | T2 1,362.50
+- R:R 3.90 at T1, 21.17 at T2 | risk 6.99
+- invalid: 5m close above 1,517.49: acceptance higher, stand down
+- verdict: valid only if the trigger prints (T1 3.90R)
 
-**S2 - Range expansion (long above VAH)** [LONG]
-- trigger: 1H close above VAH 1,505.00 while still inside value; buy the confirmation, not the poke
-- entry 1,506.50 | stop 1,497.48 | T1 1,576.70 | T2 1,612.50
-- R:R 7.78 at T1, 11.75 at T2 | risk 9.02
-- invalid: 1H close back below 1,505.00: the expansion failed, mirror the short at VAL
-- verdict: valid only if the trigger prints (T1 7.78R)
+**S2 - Range expansion (short below VAL)** [SHORT]
+- trigger: 1H close below VAL 1,362.50 while still inside value; sell the confirmation, not the poke
+- entry 1,361.10 | stop 1,369.49 | T1 1,213.10 | T2 1,335.93
+- R:R 17.64 at T1, 3.00 at T2 | risk 8.39
+- invalid: 1H close back above 1,362.50: the expansion failed, mirror the long at VAH
+- verdict: valid only if the trigger prints (T1 17.64R)
 
 **S3 - VWAP / pivot confluence (short)** [SHORT]
-- trigger: session VWAP 1,494.63 or pivot resistance near 1,494.63; sell the rejection, not the touch
-- entry 1,494.63 | stop 1,503.65 | T1 1,479.70 | T2 1,464.55
-- R:R 1.65 at T1, 3.33 at T2 | risk 9.02
-- invalid: 5m close above 1,503.65: the confluence level is lost
-- verdict: valid only if the trigger prints (T1 1.65R)
+- trigger: session VWAP 1,484.23 or pivot resistance near 1,495.80; sell the rejection, not the touch
+- entry 1,495.80 | stop 1,504.19 | T1 1,483.25 | T2 1,467.83
+- R:R 1.50 at T1, 3.33 at T2 | risk 8.39
+- invalid: 5m close above 1,504.19: the confluence level is lost
+- verdict: STAND ASIDE - T1 pays 1.50R, below the 1.5R floor
 
 ## 4) Risk note
-Stops sit 0.50-0.60x the 1H ATR (~$7.52-$9.02); funding runs +0.0300%/day ($+0.12/hr per $10k notional), so size so one ATR of adverse excursion is survivable and treat VAH/VAL pokes as noise until a 1H close confirms.
+Stops sit 0.50-0.60x the 1H ATR (~$6.99-$8.39); funding runs +0.0300%/day ($+0.12/hr per $10k notional), so size so one ATR of adverse excursion is survivable and treat VAH/VAL pokes as noise until a 1H close confirms.
 
 _Levels are conditional triggers derived from observed candles; no price forecast is implied._
