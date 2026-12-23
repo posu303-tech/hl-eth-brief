@@ -5,23 +5,23 @@
       "armed_at": null,
       "detail": "",
       "event_at": null,
-      "last_bar_t": 1798011300000,
+      "last_bar_t": 1798038300000,
       "status": "WAITING"
     },
     "1": {
       "armed_at": null,
       "detail": "5m close 1,513.20 below the invalidation 1,563.94 - plan dead",
       "event_at": 1797991200000,
-      "last_bar_t": 1797991200000,
+      "last_bar_t": 1798038300000,
       "status": "VOID"
     },
     "2": {
       "armed_at": null,
       "detail": "",
       "event_at": null,
-      "last_bar_t": 1798011300000,
+      "last_bar_t": 1798038300000,
       "status": "WAITING"
     }
   },
-  "updated_at": 1798011685884
+  "updated_at": 1798038703403
 }
