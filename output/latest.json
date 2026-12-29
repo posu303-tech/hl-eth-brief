@@ -2,15 +2,15 @@
   "symbol": "ETH",
   "plan_id": "ETH:2026-12-29",
   "day": "2026-12-29",
-  "as_of": 1798510662543,
+  "as_of": 1798540966138,
   "display_offset_minutes": 330,
-  "spot": 1566.55,
-  "mark": 1566.5,
-  "oracle": 1567.1,
+  "spot": 1552.55,
+  "mark": 1551.9,
+  "oracle": 1552.6,
   "funding_hourly": 1.25e-05,
   "funding_apr": 0.10950000000000001,
-  "open_interest": 681030.5183999998,
-  "oi_24h_pct": 3.6653907689114584,
+  "open_interest": 654721.4722,
+  "oi_24h_pct": 0.27020277865275055,
   "value_area": {
     "val": 1515.5,
     "poc": 1562.25,
@@ -21,14 +21,14 @@
     "sessions": 10
   },
   "developing_value_area": {
-    "val": 1571.5,
+    "val": 1559.0,
     "poc": 1574.75,
-    "vah": 1578.5,
-    "session_progress": 0.0956
+    "vah": 1585.0,
+    "session_progress": 0.4464
   },
   "vwap": {
-    "value": 1574.6922,
-    "sigma": 2.9988
+    "value": 1567.4103,
+    "sigma": 10.892
   },
   "prior_day": {
     "high": 1582.5,
@@ -48,14 +48,14 @@
     "s3": 1475.2667
   },
   "atr": {
-    "value": 13.0495,
-    "pct": 0.833,
-    "median_30": 12.7813,
-    "ratio": 1.021
+    "value": 12.7435,
+    "pct": 0.8208,
+    "median_30": 12.7516,
+    "ratio": 0.9994
   },
   "bias": {
-    "label": "Bullish",
-    "score": 3,
+    "label": "Balanced",
+    "score": 1,
     "max_score": 6
   },
   "regime": {
@@ -66,38 +66,38 @@
   "setups": [
     {
       "index": 0,
-      "name": "Value rejection (short from VAH)",
-      "side": "SHORT",
-      "entry": 1589.5,
-      "stop": 1596.0248,
+      "name": "Value rejection (long from VAL)",
+      "side": "LONG",
+      "entry": 1515.5,
+      "stop": 1509.1282,
       "t1": 1562.25,
-      "t2": 1515.5,
-      "arm_level": 1589.5,
-      "arm_direction": -1,
-      "invalid_level": 1596.0248,
-      "touch_band": 4.5673,
-      "risk": 6.5248,
-      "rr1": 4.1764,
-      "rr2": 11.3414,
+      "t2": 1589.5,
+      "arm_level": 1515.5,
+      "arm_direction": 1,
+      "invalid_level": 1509.1282,
+      "touch_band": 4.4602,
+      "risk": 6.3718,
+      "rr1": 7.3371,
+      "rr2": 11.6137,
       "stand_aside": false,
-      "trigger": "5m close back inside value after tagging VAH 1,589.50; enter on the loss of the edge",
-      "invalidation": "5m close above 1,596.02: acceptance higher, stand down"
+      "trigger": "5m close back inside value after tagging VAL 1,515.50; enter on the reclaim",
+      "invalidation": "5m close below 1,509.13: value rejected lower, stand down"
     },
     {
       "index": 1,
       "name": "Range expansion (long above VAH)",
       "side": "LONG",
-      "entry": 1590.805,
-      "stop": 1582.9752,
+      "entry": 1590.7744,
+      "stop": 1583.1282,
       "t1": 1597.0667,
       "t2": 1620.2333,
-      "arm_level": 1590.805,
+      "arm_level": 1590.7744,
       "arm_direction": 1,
-      "invalid_level": 1582.9752,
-      "touch_band": 4.5673,
-      "risk": 7.8297,
-      "rr1": 0.7997,
-      "rr2": 3.7586,
+      "invalid_level": 1583.1282,
+      "touch_band": 4.4602,
+      "risk": 7.6461,
+      "rr1": 0.8229,
+      "rr2": 3.8528,
       "stand_aside": true,
       "trigger": "1H close above VAH 1,589.50 while still inside value; buy the confirmation, not the poke",
       "invalidation": "1H close back below 1,589.50: the expansion failed, mirror the short at VAL"
@@ -106,20 +106,20 @@
       "index": 2,
       "name": "VWAP / pivot confluence (long)",
       "side": "LONG",
-      "entry": 1559.3333,
-      "stop": 1551.5036,
-      "t1": 1577.691,
-      "t2": 1585.4324,
-      "arm_level": 1559.3333,
+      "entry": 1536.1667,
+      "stop": 1528.5205,
+      "t1": 1561.6537,
+      "t2": 1578.3023,
+      "arm_level": 1536.1667,
       "arm_direction": 1,
-      "invalid_level": 1551.5036,
-      "touch_band": 4.5673,
-      "risk": 7.8297,
-      "rr1": 2.3446,
-      "rr2": 3.3333,
+      "invalid_level": 1528.5205,
+      "touch_band": 4.4602,
+      "risk": 7.6461,
+      "rr1": 3.3333,
+      "rr2": 5.5107,
       "stand_aside": false,
-      "trigger": "session VWAP 1,574.69 or pivot support near 1,559.33; buy the hold, not the touch",
-      "invalidation": "5m close below 1,551.50: the confluence level is lost"
+      "trigger": "session VWAP 1,567.41 or pivot support near 1,536.17; buy the hold, not the touch",
+      "invalidation": "5m close below 1,528.52: the confluence level is lost"
     }
   ],
   "warnings": []
