@@ -2,26 +2,26 @@
   "plan_id": "ETH:2026-12-31",
   "setups": {
     "0": {
-      "armed_at": null,
-      "detail": "",
-      "event_at": null,
-      "last_bar_t": 1798713000000,
-      "status": "WAITING"
+      "armed_at": 1798745700000,
+      "detail": "5m close 1,590.50 below entry 1,595.50",
+      "event_at": 1798745700000,
+      "last_bar_t": 1798745700000,
+      "status": "FIRED"
     },
     "1": {
       "armed_at": null,
-      "detail": "",
-      "event_at": null,
-      "last_bar_t": 1798713000000,
-      "status": "WAITING"
+      "detail": "5m close 1,580.80 below the invalidation 1,587.09 - plan dead",
+      "event_at": 1798741800000,
+      "last_bar_t": 1798741800000,
+      "status": "VOID"
     },
     "2": {
-      "armed_at": null,
-      "detail": "",
-      "event_at": null,
-      "last_bar_t": 1798713000000,
-      "status": "WAITING"
+      "armed_at": 1798741800000,
+      "detail": "5m close 1,580.80 above entry 1,576.90",
+      "event_at": 1798741800000,
+      "last_bar_t": 1798741800000,
+      "status": "FIRED"
     }
   },
-  "updated_at": 1798713568364
+  "updated_at": 1798759736427
 }
